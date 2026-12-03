@@ -81,11 +81,16 @@ CONSULTORES = {
         "telefone_consultor": "",
         "cargo": "Supervisor Comercial",
     },
+    "Julia Daniella de Lima": {
+        "email": "julia.lima@auracapitalsec.com.br",
+        "telefone_consultor": "",
+        "cargo": "Consultora Comercial",
+    },
 }
 
 TRIBUNAIS = [
     "TJSP", "TJRJ", "TJMG", "TJRS", "TJPR", "TJSC", "TJBA",
-    "TJGO", "TJMT", "TJMS", "TJPA", "TJAM", "TJCE", "TJPE", "TJRN", "TJDF",
+    "TJGO", "TJMT", "TJMS", "TJPA", "TJAM", "TJCE", "TJPE", "TJRN", "TJBP", "TJDF",
     "TRF1", "TRF2", "TRF3", "TRF4", "TRF5", "TRF6",
     "STJ", "STF", "TNU",
 ]
