@@ -66,11 +66,6 @@ CONSULTORES = {
         "telefone_consultor": "",
         "cargo": "Consultor Comercial",
     },
-    "Igor Nolasco Diniz": {
-        "email": "igor.diniz@auracapitalsec.com.br",
-        "telefone_consultor": "",
-        "cargo": "Consultor Comercial",
-    },
     "Wander Moreira Alves": {
         "email": "wander.alves@auracapitalsec.com.br",
         "telefone_consultor": "",
