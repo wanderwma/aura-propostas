@@ -85,7 +85,7 @@ CONSULTORES = {
 
 TRIBUNAIS = [
     "TJSP", "TJRJ", "TJMG", "TJRS", "TJPR", "TJSC", "TJBA",
-    "TJGO", "TJMT", "TJMS", "TJPA", "TJAM", "TJCE", "TJPE", "TJRN", "TJBP", "TJDF",
+    "TJGO", "TJMT", "TJMS", "TJPA", "TJAM", "TJCE", "TJPE", "TJRN", "TJPB", "TJDF",
     "TRF1", "TRF2", "TRF3", "TRF4", "TRF5", "TRF6",
     "STJ", "STF", "TNU",
 ]
