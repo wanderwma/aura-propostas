@@ -301,19 +301,12 @@ with col6:
         key="valor_proposto", on_change=formatar_campo_moeda, args=("valor_proposto",),
     )
 
-col7, col8 = st.columns(2)
-with col7:
-    prazo_pagamento = st.selectbox(
-        "Prazo de Pagamento",
-        options=["5 dias úteis", "7 dias úteis", "10 dias úteis", "15 dias úteis"],
-    )
-with col8:
-    numero_proposta = st.text_input(
-        "Número da Proposta",
-        value=(f"2026-{datetime.now().month:02d}-"
-               f"{datetime.now().day:02d}{datetime.now().hour:02d}"
-               f"{datetime.now().minute:02d}"),
-    )
+numero_proposta = st.text_input(
+    "Número da Proposta",
+    value=(f"2026-{datetime.now().month:02d}-"
+           f"{datetime.now().day:02d}{datetime.now().hour:02d}"
+           f"{datetime.now().minute:02d}"),
+)
 
 st.divider()
 
@@ -347,7 +340,7 @@ if st.button("🚀 Gerar Proposta"):
                 "tribunal": tribunal,
                 "natureza": natureza,
                 "valorProposto": valor_proposto,
-                "prazoPagamento": prazo_pagamento,
+                "prazoPagamento": "",
                 "consultor": nome_consultor,
                 "email": dados_consultor["email"],
                 "cargo": dados_consultor["cargo"],
